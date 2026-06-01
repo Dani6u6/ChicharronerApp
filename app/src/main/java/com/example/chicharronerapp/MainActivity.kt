@@ -28,7 +28,15 @@ class MainActivity : AppCompatActivity() {
         val etB = findViewById<TextInputEditText>(R.id.coefficientB)
         val etC = findViewById<TextInputEditText>(R.id.coefficientC)
         val btnCalculate = findViewById<MaterialButton>(R.id.calculateButton)
+        val btnReset = findViewById<MaterialButton>(R.id.resetButton)
         val tvResult = findViewById<TextView>(R.id.resultTextView)
+
+        btnReset.setOnClickListener {
+            etA.text?.clear()
+            etB.text?.clear()
+            etC.text?.clear()
+            tvResult.text = getString(R.string.result_placeholder)
+        }
 
         btnCalculate.setOnClickListener {
             val aStr = etA.text.toString()

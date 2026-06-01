@@ -19,4 +19,5 @@
     <string name="hint_a_short">a</string>
     <string name="hint_b_short">b</string>
     <string name="hint_c_short">c</string>
+    <string name="reset">Reiniciar</string>
 </resources>

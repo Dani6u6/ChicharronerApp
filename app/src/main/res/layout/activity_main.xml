@@ -168,6 +168,19 @@
                         app:rippleColor="#4DFFFFFF"
                         app:elevation="4dp" />
 
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/resetButton"
+                        style="?attr/materialButtonOutlinedStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="50dp"
+                        android:layout_marginTop="12dp"
+                        android:minWidth="160dp"
+                        android:text="@string/reset"
+                        android:textSize="14sp"
+                        app:cornerRadius="25dp"
+                        app:strokeColor="@color/primary_dark"
+                        app:rippleColor="#1A000000" />
+
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
