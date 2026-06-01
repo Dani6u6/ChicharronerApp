@@ -12,4 +12,11 @@
     <string name="roots_real_one">Una raíz real única:\nx = %.4f</string>
     <string name="roots_imaginary">Raíces imaginarias:\nx1 = %.4f + %.4fi\nx2 = %.4f - %.4fi</string>
     <string name="result_placeholder">Esperando valores...</string>
+    <string name="formula_template">ax² + bx + c = 0</string>
+    <string name="x_squared_plus"> x² + </string>
+    <string name="x_plus"> x + </string>
+    <string name="equals_zero"> = 0 </string>
+    <string name="hint_a_short">a</string>
+    <string name="hint_b_short">b</string>
+    <string name="hint_c_short">c</string>
 </resources>

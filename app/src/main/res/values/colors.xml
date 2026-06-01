@@ -1,40 +1,44 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Avant-garde 2025 Warm Palette -->
-    <color name="primary_light">#E53935</color>
+    <!-- Modern Yellow/Orange Palette - Light -->
+    <color name="primary_light">#FF9800</color> <!-- Orange -->
     <color name="on_primary_light">#FFFFFF</color>
-    <color name="primary_container_light">#FFDAD6</color>
-    <color name="on_primary_container_light">#410002</color>
+    <color name="primary_container_light">#FFF3E0</color>
+    <color name="on_primary_container_light">#E65100</color>
 
-    <color name="secondary_light">#B12D2D</color>
-    <color name="on_secondary_light">#FFFFFF</color>
-    <color name="secondary_container_light">#FFDAD5</color>
-    <color name="on_secondary_container_light">#410001</color>
+    <color name="secondary_light">#FBC02D</color> <!-- Yellow -->
+    <color name="on_secondary_light">#000000</color>
+    <color name="secondary_container_light">#FFF9C4</color>
+    <color name="on_secondary_container_light">#33691E</color>
 
-    <color name="background_light">#FFFBFF</color>
-    <color name="on_background_light">#201A19</color>
-    <color name="surface_light">#FFF8F7</color>
-    <color name="on_surface_light">#201A19</color>
+    <color name="background_light">#FFFFFF</color>
+    <color name="on_background_light">#212121</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="on_surface_light">#212121</color>
 
-    <color name="primary_dark">#FFB4AB</color>
-    <color name="on_primary_dark">#690005</color>
-    <color name="primary_container_dark">#93000A</color>
-    <color name="on_primary_container_dark">#FFDAD6</color>
+    <!-- Modern Yellow/Orange Palette - Dark -->
+    <color name="primary_dark">#FFB74D</color>
+    <color name="on_primary_dark">#5D4037</color>
+    <color name="primary_container_dark">#EF6C00</color>
+    <color name="on_primary_container_dark">#FFF3E0</color>
 
-    <color name="secondary_dark">#FFB4A9</color>
-    <color name="on_secondary_dark">#5F150F</color>
-    <color name="secondary_container_dark">#7D2B24</color>
-    <color name="on_secondary_container_dark">#FFDAD5</color>
+    <color name="secondary_dark">#FFF176</color>
+    <color name="on_secondary_dark">#33691E</color>
+    <color name="secondary_container_dark">#FBC02D</color>
+    <color name="on_secondary_container_dark">#FFF9C4</color>
 
-    <color name="background_dark">#120C0C</color>
-    <color name="on_background_dark">#EDE0DE</color>
-    <color name="surface_dark">#1A1110</color>
-    <color name="on_surface_dark">#EDE0DE</color>
+    <color name="background_dark">#121212</color>
+    <color name="on_background_dark">#EEEEEE</color>
+    <color name="surface_dark">#121212</color>
+    <color name="on_surface_dark">#EEEEEE</color>
 
-    <!-- Glassmorphism & Modernity -->
-    <color name="glass_white">#BCFFFFFF</color>
-    <color name="glass_dark">#BC1A1110</color>
-    <color name="gradient_start">#FF5252</color>
-    <color name="gradient_end">#B71C1C</color>
+    <!-- UI Accents -->
+    <color name="accent_yellow">#FFEB3B</color>
+    <color name="accent_orange">#FF9800</color>
+    <color name="glass_white">#F2FFFFFF</color> <!-- More opaque white for white background -->
+    <color name="glass_dark">#F2212121</color>
+    <color name="gradient_start">#FFF8E1</color> <!-- Very light amber -->
+    <color name="gradient_end">#FFFFFF</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
 </resources>
