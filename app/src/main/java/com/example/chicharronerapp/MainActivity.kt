@@ -1,32 +1,33 @@
 package com.example.chicharronerapp
 
 import android.os.Bundle
-import android.widget.Button
-import android.widget.EditText
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import java.util.Locale
-import kotlin.math.sqrt
+import com.google.android.material.button.MaterialButton
+import com.google.android.material.textfield.TextInputEditText
 import kotlin.math.abs
+import kotlin.math.sqrt
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
+
+        val mainView = findViewById<androidx.constraintlayout.widget.ConstraintLayout>(R.id.main)
+        ViewCompat.setOnApplyWindowInsetsListener(mainView) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
 
-        val etA = findViewById<EditText>(R.id.coefficientA)
-        val etB = findViewById<EditText>(R.id.coefficientB)
-        val etC = findViewById<EditText>(R.id.coefficientC)
-        val btnCalculate = findViewById<Button>(R.id.calculateButton)
+        val etA = findViewById<TextInputEditText>(R.id.coefficientA)
+        val etB = findViewById<TextInputEditText>(R.id.coefficientB)
+        val etC = findViewById<TextInputEditText>(R.id.coefficientC)
+        val btnCalculate = findViewById<MaterialButton>(R.id.calculateButton)
         val tvResult = findViewById<TextView>(R.id.resultTextView)
 
         btnCalculate.setOnClickListener {
