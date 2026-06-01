@@ -35,7 +35,7 @@ class MainActivity : AppCompatActivity() {
             val cStr = etC.text.toString()
 
             if (aStr.isEmpty() || bStr.isEmpty() || cStr.isEmpty()) {
-                tvResult.text = "Por favor, ingresa todos los coeficientes"
+                tvResult.text = getString(R.string.error_empty_fields)
                 return@setOnClickListener
             }
 
@@ -44,7 +44,7 @@ class MainActivity : AppCompatActivity() {
             val c = cStr.toDoubleOrNull() ?: 0.0
 
             if (a == 0.0) {
-                tvResult.text = "El coeficiente 'a' no puede ser 0 (división entre cero)"
+                tvResult.text = getString(R.string.error_div_zero)
                 return@setOnClickListener
             }
 
@@ -54,20 +54,16 @@ class MainActivity : AppCompatActivity() {
                 discriminant > 0 -> {
                     val x1 = (-b + sqrt(discriminant)) / (2 * a)
                     val x2 = (-b - sqrt(discriminant)) / (2 * a)
-                    tvResult.text = String.format(Locale.getDefault(), "Dos raíces reales:\nx1 = %.4f\nx2 = %.4f", x1, x2)
+                    tvResult.text = getString(R.string.roots_real_two, x1, x2)
                 }
                 discriminant == 0.0 -> {
                     val x = -b / (2 * a)
-                    tvResult.text = String.format(Locale.getDefault(), "Una raíz real única:\nx = %.4f", x)
+                    tvResult.text = getString(R.string.roots_real_one, x)
                 }
                 else -> {
                     val realPart = -b / (2 * a)
                     val imaginaryPart = sqrt(abs(discriminant)) / (2 * a)
-                    tvResult.text = String.format(
-                        Locale.getDefault(),
-                        "Raíces imaginarias:\nx1 = %.4f + %.4fi\nx2 = %.4f - %.4fi",
-                        realPart, imaginaryPart, realPart, imaginaryPart
-                    )
+                    tvResult.text = getString(R.string.roots_imaginary, realPart, imaginaryPart, realPart, imaginaryPart)
                 }
             }
         }
