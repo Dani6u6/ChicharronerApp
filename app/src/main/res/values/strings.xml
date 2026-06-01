@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">ChicharronerApp</string>
+    <string name="title">Calculadora Cuadrática</string>
+    <string name="hint_a">Coeficiente a</string>
+    <string name="hint_b">Coeficiente b</string>
+    <string name="hint_c">Coeficiente c</string>
+    <string name="calculate">Calcular</string>
+    <string name="result_label">Resultado:</string>
+    <string name="error_empty_fields">Por favor, ingresa todos los coeficientes</string>
+    <string name="error_div_zero">El coeficiente \'a\' no puede ser 0 (división entre cero)</string>
+    <string name="roots_real_two">Dos raíces reales:\nx1 = %.4f\nx2 = %.4f</string>
+    <string name="roots_real_one">Una raíz real única:\nx = %.4f</string>
+    <string name="roots_imaginary">Raíces imaginarias:\nx1 = %.4f + %.4fi\nx2 = %.4f - %.4fi</string>
 </resources>
