@@ -11,4 +11,5 @@
     <string name="roots_real_two">Dos raíces reales:\nx1 = %.4f\nx2 = %.4f</string>
     <string name="roots_real_one">Una raíz real única:\nx = %.4f</string>
     <string name="roots_imaginary">Raíces imaginarias:\nx1 = %.4f + %.4fi\nx2 = %.4f - %.4fi</string>
+    <string name="result_placeholder">Esperando valores...</string>
 </resources>
