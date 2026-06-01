@@ -21,6 +21,11 @@
     <color name="primary_container_dark">#93000A</color>
     <color name="on_primary_container_dark">#FFDAD6</color>
 
+    <color name="secondary_dark">#FFB4A9</color>
+    <color name="on_secondary_dark">#5F150F</color>
+    <color name="secondary_container_dark">#7D2B24</color>
+    <color name="on_secondary_container_dark">#FFDAD5</color>
+
     <color name="background_dark">#120C0C</color>
     <color name="on_background_dark">#EDE0DE</color>
     <color name="surface_dark">#1A1110</color>
